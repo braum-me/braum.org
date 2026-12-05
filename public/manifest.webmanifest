@@ -1,0 +1,23 @@
+{
+  "name": "AI-Stack-Fit",
+  "short_name": "AI-Stack-Fit",
+  "description": "In 90 Sekunden welche AI-Tools wirklich zu Ihrem DACH-Unternehmen passen.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#051E16",
+  "theme_color": "#051E16",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
